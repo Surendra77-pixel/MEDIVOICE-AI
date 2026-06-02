@@ -100,4 +100,4 @@ The backend is a robust RESTful API built on Node.js, handling complex AI orches
 
 5. **Usage:**
    - Sign up as a Doctor to automatically trigger the mock data seeding.
-   - Navigate the dashboard, start the Live Translator, or manage Clinical Notes!
+   - Navigate the dashboard, start the Live Translator, or manage Clinical Notes!!   
