@@ -1,11 +1,11 @@
 const request = require('supertest');
 const express = require('express');
 const aiRoutes = require('../routes/aiRoutes');
-const { verifyToken } = require('../middleware/authMiddleware');
+const { protect } = require('../middleware/authMiddleware');
 
 // Mock auth middleware to bypass token check
 jest.mock('../middleware/authMiddleware', () => ({
-  verifyToken: (req, res, next) => {
+  protect: (req, res, next) => {
     req.user = { id: 'test-user-id', role: 'doctor' };
     next();
   }
